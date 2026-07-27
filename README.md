@@ -15,7 +15,8 @@ Files are organized by part and chapter, mirroring the book's own structure:
 examples/
 └── part-1-foundations/
     ├── model_memory_footprint.py   (Chapter 1 — Introduction to LLMs)
-    └── word_vector_arithmetic.py   (Chapter 2 — History of NLP)
+    ├── word_vector_arithmetic.py   (Chapter 2 — History of NLP)
+    └── compute_optimal_scaling.py  (Chapter 3 — Foundation Models)
 ```
 
 ## Running an example
